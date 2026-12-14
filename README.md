@@ -1,8 +1,8 @@
-# 💫 Hi 👋, I'm Nihar Ranjan Bora
+#  Hi , I'm Nihar Ranjan Bora
 
 **A passionate AI/ML Researcher || Machine Learning Engineer || Deep Learning Enthusiast from India 🇮🇳**
 
-Email Me 👉 ✉️ **niharbora678@gmail.com** For Research Collaboration/Projects or Anything Else. 😊😊
+Email Me  ✉️ **niharbora678@gmail.com** For Research Collaboration/Projects or Anything Else. 
 
 - 🔭 **I’m currently working on:** AI-Enabled Energy Management and Decision Intelligence at BIT Mesra – LTTS CoE-AEDI
 - 🌱 **I’m currently learning:** Artificial Intelligence, Machine Learning, Deep Learning, Data Science, and High-Performance Computing
